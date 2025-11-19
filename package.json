@@ -1,4 +1,11 @@
 {
+  "name": "quickcart-root",
+  "private": true,
+  "scripts": {
+    "install-client-deps": "npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix client"
+  },
   "dependencies": {
     "react-router-dom": "^7.9.6"
   }
